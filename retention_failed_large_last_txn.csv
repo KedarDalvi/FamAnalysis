@@ -1,0 +1,3 @@
+last_txn_outcome,users,retained_users,retention_rate_pct,churned_users,churn_rate_pct,never_active_users,never_active_pct
+Other,86,11,12.79,62,72.09,13,15.12
+"Failed large last txn",14,2,14.29,10,71.43,2,14.29

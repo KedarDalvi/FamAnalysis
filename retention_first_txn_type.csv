@@ -1,0 +1,9 @@
+first_txn_type,retained,users
+"Card transaction",False,15
+"Card transaction",True,3
+Credit,False,20
+Credit,True,3
+"Debit to merchant account",False,26
+"Debit to merchant account",True,5
+"Debit to personal account",False,12
+"Debit to personal account",True,2

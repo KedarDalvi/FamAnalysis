@@ -1,0 +1,2 @@
+total_users,activated_users,activated_pct,retained_users,retention_rate_overall_pct,retention_rate_among_activated_pct,churned_users,churn_pct_overall,churn_pct_among_activated,never_active_users,never_active_pct
+100,85,85.00,13,13.00,15.29,72,72.00,84.71,15,15.00

@@ -1,0 +1,2 @@
+total_users,active_m1,activation_rate_m1_pct,retained_after_m1,pct_retained_m2_from_m1,pct_drop_after_m1,retained_after_m2,pct_retained_m3_from_m2,pct_drop_after_m2,pct_retained_to_m3_overall
+100,51,51.00,32,62.75,37.25,13,40.63,59.38,13.00

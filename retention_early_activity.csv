@@ -1,0 +1,4 @@
+second_txn_timing,users,retained_users,retention_rate_pct
+"Within 30 days",24,5,20.83
+"Within 7 days",29,6,20.69
+"After 30 days or No second txn",32,2,6.25
